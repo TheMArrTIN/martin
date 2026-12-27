@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://multivarka01.github.io/multivarka/sitemap.xml
+Sitemap: https://martin098.duckdns.org/sitemap.xml
